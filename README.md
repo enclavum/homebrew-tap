@@ -13,4 +13,4 @@ brew install otaku  # otaku (CLI)
 
 ## Formulae
 
-- **[otaku](https://github.com/enclavum/otaku)**: LLM frontend for roleplay and creative writing
+- **[otaku](https://github.com/enclavum/otaku)**: LLM frontend for roleplay
