@@ -5,8 +5,8 @@ class Otaku < Formula
   homepage "https://github.com/enclavum/otaku"
   # The sdist attached to the release, not the tag archive: an asset carries a
   # public download count, the archive is counted nowhere.
-  url "https://github.com/enclavum/otaku/releases/download/v0.12.0/otaku-0.12.0.tar.gz"
-  sha256 "50070daac749ceebfbc8290fb13f1df0ab5d58a03b82242f9aedbd8b55f646ac"
+  url "https://github.com/enclavum/otaku/releases/download/v0.12.1/otaku-0.12.1.tar.gz"
+  sha256 "05bfc54870f2322436ac75338c4d217e05b3c77578c3e95704a76861b74ce06a"
   license "AGPL-3.0-only"
   head "https://github.com/enclavum/otaku.git", branch: "main"
 
